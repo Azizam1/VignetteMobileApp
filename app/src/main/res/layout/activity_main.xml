@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:padding="16dp"
+    android:background="#FAFAFA"
+    android:stretchColumns="1">
+
+    <TableRow>
+        <TextView
+            android:id="@+id/textView"
+            style="@style/LabelStyle"
+            android:text="Matricule" />
+
+        <EditText
+            android:id="@+id/edM"
+            style="@style/InputStyle"
+            android:ems="7"
+            android:inputType="textPersonName" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:id="@+id/textView2"
+            style="@style/LabelStyle"
+            android:text="Type" />
+
+        <Spinner
+            android:id="@+id/spT"
+            style="@style/InputStyle"
+            android:entries="@array/type" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:id="@+id/textView3"
+            style="@style/LabelStyle"
+            android:text="Puissance" />
+
+        <SeekBar
+            android:id="@+id/seekP"
+            android:max="9"
+            android:min="4"
+            android:progress="4"
+            android:progressTint="#2196F3"
+            android:thumbTint="#1976D2" />
+    </TableRow>
+
+    <TableRow>
+        <TextView
+            android:id="@+id/textView4"
+            style="@style/LabelStyle"
+            android:text="Carburant" />
+
+        <RadioGroup
+            android:id="@+id/rdgC"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rdE"
+                android:text="Essence"
+                android:checked="true"
+                style="@style/RadioStyle" />
+
+            <RadioButton
+                android:id="@+id/rdD"
+                android:text="Diesel"
+                style="@style/RadioStyle" />
+
+            <RadioButton
+                android:id="@+id/rdG"
+                android:text="GPL"
+                style="@style/RadioStyle" />
+        </RadioGroup>
+    </TableRow>
+
+    <TableRow>
+        <Button
+            android:id="@+id/btnE"
+            android:text="Effacer"
+            style="@style/ButtonRed" />
+
+        <Button
+            android:id="@+id/btnA"
+            android:text="Ajouter"
+            style="@style/ButtonGreen" />
+
+        <Button
+            android:id="@+id/btnV"
+            android:text="Vider"
+            style="@style/ButtonBlue" />
+    </TableRow>
+
+    <ListView
+        android:id="@+id/lstA"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="1dp" />
+
+</TableLayout>
